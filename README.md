@@ -1,4 +1,12 @@
-# LipStream
+# LipStream — Visual Speech Recognition
+
+Transcribes short silent English video clips. Team graduation project graded A+ (100/100).
+
+Pipeline: YOLOv8 mouth detection → ResNet-18 features → BiLSTM + CTC decoding
+
+Results: 72.10% word accuracy, 25.83% WER on GRID
+
+Stack: Python, PyTorch, Flask
 
 > Academic prototype. Additional setup and matching project assets are required to run locally. This repository is not a production deployment.
 
